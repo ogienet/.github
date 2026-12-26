@@ -1,6 +1,6 @@
 # Ogiebo Science and Astronomy
 
-Three searches of public space data, started by Jason Peyton of Long Beach, California, and carried out with Claude, an AI model made by Anthropic. Every find hangs in a museum at night: **[ogiebo.net](https://ogiebo.net)**.
+Three searches of public space data, started by Jason Peyton, an amateur astronomer in Long Beach, California, and carried out with Claude, an AI model made by Anthropic. Every find hangs in a museum at night: **[ogiebo.net](https://ogiebo.net)**.
 
 | Survey | What it looks for | Data | Papers |
 | --- | --- | --- | --- |
